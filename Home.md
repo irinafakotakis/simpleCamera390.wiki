@@ -13,18 +13,38 @@ Contains no ads or unnecessary permissions. It is fully opensource, provides cus
 ---
 
 
-# Sprint 1
+# Release 1
 
 ---
 
-# Sprint 2
+## Sprint 1
 
 ---
 
-# Sprint 3
+## Sprint 2
 
 ---
 
-# Sprint 4
+# Release 2
+
+---
+
+## Sprint 3
+
+---
+
+## Sprint 4
+
+---
+
+# Release 3
+
+---
+
+## Sprint 5
+
+---
+
+## Sprint 6
 
 ---
