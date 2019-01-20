@@ -13,4 +13,18 @@ Contains no ads or unnecessary permissions. It is fully opensource, provides cus
 ---
 
 
-#we will post here our progress and our plan for the sprints
+#Sprint 1
+
+---
+
+#Sprint 2
+
+---
+
+#Sprint 3
+
+---
+
+#Sprint 4
+
+---
