@@ -11,3 +11,6 @@ If you want to launch this app at pressing the hardware camera button, you might
 Contains no ads or unnecessary permissions. It is fully opensource, provides customizable colours.
 
 ---
+
+
+#we will post here our progress and our plan for the sprints
