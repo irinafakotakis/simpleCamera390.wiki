@@ -9,4 +9,5 @@ The camera is usable for both photo taking and video recording. You can switch b
 If you want to launch this app at pressing the hardware camera button, you might have to disable the built-in Camera app in Settings -> Apps -> Camera -> Disable.
 
 Contains no ads or unnecessary permissions. It is fully opensource, provides customizable colours.
+
 ---
