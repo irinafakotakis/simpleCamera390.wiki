@@ -5,13 +5,13 @@ This page contains the architecture recovered from the Simple-Camera app. The fo
 ###  Class Diagram
 <a href="https://imgur.com/wClHFwy"><img src="https://i.imgur.com/wClHFwy.png" title="source: imgur.com" /></a>
 
-### Activities Package relative expansion (inherited classes and extensions not expanded)
+### Activities Package - base classes and extensions not expanded
 <img src="https://www.pastepic.xyz/images/2019/01/22/Activities_Package54c8e8ce546e3d39.png" alt="Activities_Package54c8e8ce546e3d39.png" border="0">
 
 ### Activities Package complete expansion
 <a href="https://imgur.com/huRT1S4"><img src="https://i.imgur.com/huRT1S4.png" title="source: imgur.com" /></a>
 
-### Views Package relative expansion (inherited classes and extensions not expanded)
+### Views Package - base classes and extensions not expanded
 <img src="https://www.pastepic.xyz/images/2019/01/22/Views_Package04745230d5de2ec7.png" alt="Views_Package04745230d5de2ec7.png" border="0">
 
 ### Views Package complete expansion
