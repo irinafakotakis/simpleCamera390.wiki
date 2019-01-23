@@ -1,5 +1,7 @@
 This page contains the architecture recovered from the Simple-Camera app. The following diagrams were directly extracted from the Kotlin sub-directory of the project. 
 
+# Release One 
+## Sprint 1
 ###  Class Diagram
 <a href="https://imgur.com/wClHFwy"><img src="https://i.imgur.com/wClHFwy.png" title="source: imgur.com" /></a>
 
