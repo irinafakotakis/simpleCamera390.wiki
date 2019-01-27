@@ -12,13 +12,13 @@ The expanded classes consists of the **MainActivity**, **SplashActivity**, **Set
 
 <img src="https://www.pastepic.xyz/images/2019/01/22/Activities_Package54c8e8ce546e3d39.png" alt="Activities_Package54c8e8ce546e3d39.png" border="0">
 
-### Activities Package - complete expansion
-<a href="https://imgur.com/huRT1S4"><img src="https://i.imgur.com/huRT1S4.png" title="source: imgur.com" /></a>
-
 ### Views Package - base classes and extensions not expanded
 The expanded classes consists of the **CameraPreview**, **AutoFitTextureView** and **FocusCircleView**. Notice that the **CameraPreview** class contains the core features of the Simple-Camera application including the _captureStillPicture_ and _startRecording_ functions.   
 
 <img src="https://www.pastepic.xyz/images/2019/01/22/Views_Package04745230d5de2ec7.png" alt="Views_Package04745230d5de2ec7.png" border="0">
+
+### Activities Package - complete expansion
+<a href="https://imgur.com/huRT1S4"><img src="https://i.imgur.com/huRT1S4.png" title="source: imgur.com" /></a>
 
 ### Views Package - complete expansion
 <a href="https://imgur.com/YXxmZyo"><img src="https://i.imgur.com/YXxmZyo.png" title="source: imgur.com" /></a>
