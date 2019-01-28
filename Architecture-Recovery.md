@@ -22,3 +22,6 @@ The expanded classes consists of the **CameraPreview**, **AutoFitTextureView** a
 
 ### Views Package - complete expansion
 <a href="https://imgur.com/YXxmZyo"><img src="https://i.imgur.com/YXxmZyo.png" title="source: imgur.com" /></a>
+
+## Sprint 2
+The architecture and diagrams relevant to the implementation of the basic feature will be posted here.
