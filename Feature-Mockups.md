@@ -2,7 +2,7 @@ The following page will include the mockups of the features for the 3 releases.
 
 <a href="#sprint-2-release-1">Sprint 2 (Release 1)</a>
 <br>
-Sprints 3 and 4 (Release 2)
+<a href="#sprints-3-and-4-release-2">Sprints 3 and 4 (Release 2)</a>
 <br>
 Sprint 5
 <br>
@@ -20,3 +20,9 @@ Sprint 6 (Release 3)
 ![](https://i.imgur.com/fgA9Yyb.jpg)
 ##### Step 5: <br>
 ![](https://i.imgur.com/U6oinSA.jpg)
+<br>
+<br>
+## Sprints 3 and 4 (Release 2)
+![](https://imgur.com/LZUxw5x)
+<br>
+The steps for this mock up go from left to right, top to bottom. In red would be where the user clicks, and in green would be the additions we would create to make the feature possible to use. For the gray-scale algorithm, we have decided to use the green-channel algorithm for greater speed based on the following article http://www.tannerhelland.com/3643/grayscale-image-algorithm-vb6/.
