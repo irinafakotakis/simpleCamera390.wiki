@@ -24,4 +24,11 @@ The expanded classes consists of the **CameraPreview**, **AutoFitTextureView** a
 <a href="https://imgur.com/YXxmZyo"><img src="https://i.imgur.com/YXxmZyo.png" title="source: imgur.com" /></a>
 
 ## Sprint 2
-The architecture and diagrams relevant to the implementation of the basic feature will be posted here.
+After the implementation of the basic feature: change docker color. 
+
+### Helpers Package - complete expansion
+A new class was introduced to the project. The MyPreference class (in pink) in the helper package allows us to save the user's preferred docker color and call the saved data from the main activity page.  
+<a href="https://imgur.com/tAwST1w"><img src="https://i.imgur.com/tAwST1w.png" title="source: imgur.com" /></a>
+
+### Updated Class Diagram
+<a href="https://imgur.com/nUYXDMO"><img src="https://i.imgur.com/nUYXDMO.png" title="source: imgur.com" /></a>
