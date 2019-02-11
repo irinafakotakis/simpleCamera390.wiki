@@ -19,11 +19,23 @@ Contains no ads or unnecessary permissions. It is fully opensource, provides cus
 
 ## Sprint 1
 
+
 ---
+
+* TravisCI Integration with a sample unit test.
+* Basic Feature Mockup
+* Architecture and Infastructure extraction
+
 
 ## Sprint 2
 
 ---
+
+* Plan for release 2
+* Mockup for advanced feature No.1
+* Mokcup for advanced feature No.2
+* Implementation of Basic Feature (docker colour picker)
+* Tests for Basic Feature
 
 # Release 2
 
@@ -33,9 +45,22 @@ Contains no ads or unnecessary permissions. It is fully opensource, provides cus
 
 ---
 
+* Test Coverage
+* Static Analysis tool
+* Gridlines function
+* Gridlines toggle option layout
+* Gridlines feature story
+* Black & White Filter Story
+
 ## Sprint 4
 
 ---
+
+* B&W filter function
+* B&W filter front-end layout
+* In-app DCIM screen
+
+
 
 # Release 3
 
@@ -44,6 +69,8 @@ Contains no ads or unnecessary permissions. It is fully opensource, provides cus
 ## Sprint 5
 
 ---
+
+* Firebase APM
 
 ## Sprint 6
 
