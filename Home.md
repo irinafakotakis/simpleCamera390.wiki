@@ -22,9 +22,9 @@ Contains no ads or unnecessary permissions. It is fully opensource, provides cus
 
 ---
 
-* TravisCI Integration with a sample unit test.
+* [TravisCI Integration with a sample unit test.](https://github.com/irinafakotakis/simpleCamera390/issues/1)
 * Basic Feature Mockup
-* Architecture and Infastructure extraction
+* Architecture and Infrastructure extraction
 
 
 ## Sprint 2
@@ -46,20 +46,19 @@ Contains no ads or unnecessary permissions. It is fully opensource, provides cus
 ---
 
 * Test Coverage
-* Static Analysis tool
-* Gridlines function
-* Gridlines toggle option layout
-* Gridlines feature story
-* Black & White Filter Story
+* B&W filter function
+* B&W filter front-end layout
+* In-app DCIM screen
+* B&W filter Story
 
 ## Sprint 4
 
 ---
 
-* B&W filter function
-* B&W filter front-end layout
-* In-app DCIM screen
-
+* Static Analysis tool
+* Gridlines function
+* Gridlines toggle option layout
+* Gridlines feature story
 
 
 # Release 3
