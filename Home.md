@@ -22,20 +22,21 @@ Contains no ads or unnecessary permissions. It is fully opensource, provides cus
 
 ---
 
-* [TravisCI Integration with a sample unit test.](https://github.com/irinafakotakis/simpleCamera390/issues/1)
-* Basic Feature Mockup
-* Architecture and Infrastructure extraction
+* [TravisCI Integration](https://github.com/irinafakotakis/simpleCamera390/issues/1)
+* [Sample unit test to test TravisCI ](https://github.com/irinafakotakis/simpleCamera390/issues/6)
+* [Basic Feature Mockup](https://github.com/irinafakotakis/simpleCamera390/issues/23)
+* [ArchMockupre extraction](https://github.com/irinafakotakis/simpleCamera390/issues/2)
 
 
 ## Sprint 2
 
 ---
 
-* Plan for release 2
-* Mockup for advanced feature No.1
-* Mokcup for advanced feature No.2
-* Implementation of Basic Feature (docker colour picker)
-* Tests for Basic Feature
+* [Plan for release 2](https://github.com/irinafakotakis/simpleCamera390/issues/15)
+* [Mockup for advanced feature No.1](https://github.com/irinafakotakis/simpleCamera390/issues/24)
+* [Mockup for advanced feature No.2](https://github.com/irinafakotakis/simpleCamera390/issues/25)
+* [Implementation for Docker Color Function](https://github.com/irinafakotakis/simpleCamera390/issues/30)
+* [Tests for Basic Feature](https://github.com/irinafakotakis/simpleCamera390/issues/19)
 
 # Release 2
 
@@ -45,20 +46,20 @@ Contains no ads or unnecessary permissions. It is fully opensource, provides cus
 
 ---
 
-* Test Coverage
-* B&W filter function
-* B&W filter front-end layout
-* In-app DCIM screen
-* B&W filter Story
+* [Test Coverage](https://github.com/irinafakotakis/simpleCamera390/issues/44)
+* [B&W filter function](https://github.com/irinafakotakis/simpleCamera390/issues/39)
+* [B&W filter front-end layout](https://github.com/irinafakotakis/simpleCamera390/issues/38)
+* [In-app DCIM screen](https://github.com/irinafakotakis/simpleCamera390/issues/37)
+* [B&W filter Story](https://github.com/irinafakotakis/simpleCamera390/issues/36)
 
 ## Sprint 4
 
 ---
 
-* Static Analysis tool
-* Gridlines function
-* Gridlines toggle option layout
-* Gridlines feature story
+* [Static Analysis tool](https://github.com/irinafakotakis/simpleCamera390/issues/43)
+* [Gridlines function](https://github.com/irinafakotakis/simpleCamera390/issues/42)
+* [Gridlines toggle option layout](https://github.com/irinafakotakis/simpleCamera390/issues/41)
+* [Gridlines feature story](https://github.com/irinafakotakis/simpleCamera390/issues/40)
 
 
 # Release 3
@@ -69,7 +70,7 @@ Contains no ads or unnecessary permissions. It is fully opensource, provides cus
 
 ---
 
-* Firebase APM
+* [Firebase APM](https://github.com/irinafakotakis/simpleCamera390/issues/45)
 
 ## Sprint 6
 
