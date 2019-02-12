@@ -30,5 +30,9 @@ After the implementation of the basic feature: change docker color.
 A new class was introduced to the project. The MyPreference class (in pink) in the helper package allows us to save the user's preferred docker color and call the saved data from the main activity page.  
 <a href="https://imgur.com/tAwST1w"><img src="https://i.imgur.com/tAwST1w.png" title="source: imgur.com" /></a>
 
+### DockerColorChange Sequence Diagram
+Because the functionality of the docker color change is embedded in other functions within the MainActivity and SettingsActivity classes, they will not be reflected in the class diagrams. To bypass this problem, a sequence diagram has been made to illustrate the docker color change implementation.
+<a href="https://imgur.com/SeHwE9C"><img src="https://i.imgur.com/SeHwE9C.png" title="source: imgur.com" /></a>
+
 ### Updated Class Diagram
 <a href="https://imgur.com/nUYXDMO"><img src="https://i.imgur.com/nUYXDMO.png" title="source: imgur.com" /></a>
