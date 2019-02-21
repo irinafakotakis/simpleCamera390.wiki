@@ -2,7 +2,7 @@
 
 ***
 
-**Do not push your local branch until the following conditions have been met:**
+**Do not push your local branch until the following conditions have been met.**
 
 ***
 
