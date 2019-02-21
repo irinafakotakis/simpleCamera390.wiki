@@ -20,4 +20,6 @@ _Example_: commit `added tests for gridlines` should be changed to `[#gridlines_
 
 PR reviewers may not approve a pr on grounds of a job well done. The comments on the pr should be related to the files changed. 
 
-Refer to this [Travis CI PR](https://github.com/irinafakotakis/simpleCamera390/pull/8).
+Refer to this [Good PR comments](https://github.com/irinafakotakis/simpleCamera390/pull/8).
+
+Avoid this [Bad PR comments](https://github.com/irinafakotakis/simpleCamera390/pull/34) 
