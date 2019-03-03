@@ -32,3 +32,9 @@ The steps for this mock up go from left to right, top to bottom. In red would be
 ![](https://i.imgur.com/ggOJ0OH.jpg) 
 <br>
 The steps for this mock up the steps to toggle on the gridlines follows the order from left to right.
+
+### Shutter Notification
+<br>
+This mockup displays the process of how the shutter notification functions. The red displays where the user clicks. The notification box is also surrounded in red as the user will be able to 'dismiss' the notification by swiping up.
+<br>
+![][Shutter Notification](https://imgur.com/H4U0jFA)
