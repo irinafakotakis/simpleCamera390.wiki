@@ -37,4 +37,5 @@ The steps for this mock up the steps to toggle on the gridlines follows the orde
 <br>
 This mockup displays the process of how the shutter notification functions. The red displays where the user clicks. The notification box is also surrounded in red as the user will be able to 'dismiss' the notification by swiping up.
 <br>
-![][Shutter Notification](https://imgur.com/H4U0jFA)
+
+![](https://i.imgur.com/H4U0jFA.jpg)
