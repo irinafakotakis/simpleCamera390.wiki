@@ -20,9 +20,6 @@ The expanded classes consists of the **CameraPreview**, **AutoFitTextureView** a
 ### Activities Package - complete expansion
 <a href="https://imgur.com/huRT1S4"><img src="https://i.imgur.com/huRT1S4.png" title="source: imgur.com" /></a>
 
-### Views Package - complete expansion
-<a href="https://imgur.com/YXxmZyo"><img src="https://i.imgur.com/YXxmZyo.png" title="source: imgur.com" /></a>
-
 ## Sprint 2
 After the implementation of the basic feature: change docker color. 
 
