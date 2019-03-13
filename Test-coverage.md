@@ -2,6 +2,6 @@ This page contains the test coverage for the features that have been implemented
 # Release Two
 ## Sprint 3
 ###  Overall coverage
-![overall coverage sprint 3](https://imgur.com/R1wE0yg)
+![overall coverage sprint 3](https://imgur.com/R1wE0yg.png)
 ###  MainActivity coverage
-![mainactivity coverage sprint 3](https://imgur.com/aEtlwIj)
+![mainactivity coverage sprint 3](https://imgur.com/aEtlwIj.png)
