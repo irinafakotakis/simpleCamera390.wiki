@@ -28,6 +28,12 @@ Sprint 6 (Release 3)
 <br>
 The steps for this mock up go from left to right, top to bottom. In red would be where the user clicks, and in green would be the additions we would create to make the feature possible to use. For the gray-scale algorithm, we have decided to use the green-channel algorithm for greater speed based on the following article http://www.tannerhelland.com/3643/grayscale-image-algorithm-vb6/.
 <br>
+### Saturation camera filter
+![](https://i.imgur.com/vLW6Z3y.png)
+<br>
+The steps for this mock up go from left to right. This is the final design agreed upon after not a consideration from the team after the design from the Black and White filter.
+<br>
+
 ### Functionality to toggle Gridlines
 ![](https://i.imgur.com/ggOJ0OH.jpg) 
 <br>
