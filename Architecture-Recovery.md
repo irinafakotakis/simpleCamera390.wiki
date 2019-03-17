@@ -12,11 +12,10 @@ The expanded classes consists of the **MainActivity**, **SplashActivity**, **Set
 
 <img src="https://www.pastepic.xyz/images/2019/01/22/Activities_Package54c8e8ce546e3d39.png" alt="Activities_Package54c8e8ce546e3d39.png" border="0">
 
-### Views Package - base classes and extensions not expanded
+### Views Package - base classes and extensions not expanded (updated from sprint 4)
 The expanded classes consists of the **CameraPreview**, **AutoFitTextureView** and **FocusCircleView**. Notice that the **CameraPreview** class contains the core features of the Simple-Camera application including the _captureStillPicture_ and _startRecording_ functions.   
 
-<img src="https://www.pastepic.xyz/images/2019/01/22/Views_Package04745230d5de2ec7.png" alt="Views_Package04745230d5de2ec7.png" border="0">
-
+<a href="https://imgur.com/oE5GQRo"><img src="https://i.imgur.com/oE5GQRo.png" title="source: imgur.com" /></a>
 ### Activities Package - complete expansion
 <a href="https://imgur.com/huRT1S4"><img src="https://i.imgur.com/huRT1S4.png" title="source: imgur.com" /></a>
 
@@ -36,6 +35,15 @@ Because the functionality of the docker color change is embedded in other functi
 
 # Release Two 
 ## Sprint 3 & 4
-The **MainActivity** class on the left shows the addition of methods for the functionality of the Gridlines and Notification features of Sprint 3. The **MainActivity** class on the right contains the new functions for the _Filter Suite_ epic feature, namely the addition of the black & white filter and the saturation filter of Sprint 4. 
+### Changes to the MainActivity class
+The class on the left shows the addition of methods for the functionality of the Gridlines and Notification features of Sprint 3. The class on the right contains the new functions for the _Filter Suite_ epic feature, namely the addition of the black & white filter and the saturation filter of Sprint 4. 
 
 <a href="https://imgur.com/S60R6FL"><img src="https://i.imgur.com/S60R6FL.png" title="source: imgur.com" /></a>
+### Changes to the MyPreview interface
+Function setCameraEffect() is overridden in the CameraPreview class for Sprint 4. 
+
+<a href="https://imgur.com/VNUpyf8"><img src="https://i.imgur.com/VNUpyf8.jpg" title="source: imgur.com" /></a> 
+### Changes to the CameraPreview class
+The attributes and functions implemented for the black & white filter and the saturation filter of Sprint 4 are highlighted.
+
+<a href="https://imgur.com/76I3V22"><img src="https://i.imgur.com/76I3V22.jpg" title="source: imgur.com" /></a>
