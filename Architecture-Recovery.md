@@ -32,8 +32,8 @@ Because the functionality of the docker color change is embedded in other functi
 ## Sprint 3 & 4
 ### Changes to the MainActivity class (Sprint 3 & 4)
 The class on the left shows the addition of methods for the functionality of the Gridlines and Notification features of Sprint 3. The class on the right contains the new functions for the _Filter Suite_ epic feature, namely the addition of the black & white filter and the saturation filter of Sprint 4. 
-                                                                |
-<pre>               SPRINT 3                                    SPRINT 4</pre>
+                                                                
+<pre>                 SPRINT 3                                  SPRINT 4</pre>
 <a href="https://imgur.com/mMSY5oh"><img src="https://i.imgur.com/mMSY5oh.png" title="source: imgur.com" /></a>
 ### Changes to the MyPreview interface (Sprint 4)
 Function setCameraEffect() is overridden in the CameraPreview class for Sprint 4. 
