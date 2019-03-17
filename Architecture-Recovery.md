@@ -35,4 +35,7 @@ Because the functionality of the docker color change is embedded in other functi
 <a href="https://imgur.com/nUYXDMO"><img src="https://i.imgur.com/nUYXDMO.png" title="source: imgur.com" /></a>
 
 # Release Two 
-## Sprint 3
+## Sprint 3 & 4
+The **MainActivity** class on the left shows the addition of methods for the functionality of the Gridlines and Notification features of Sprint 3. The **MainActivity** class on the right contains the new functions for the _Filter Suite_ epic feature, namely the addition of the black & white filter and the saturation filter of Sprint 4. 
+
+<a href="https://imgur.com/S60R6FL"><img src="https://i.imgur.com/S60R6FL.png" title="source: imgur.com" /></a>
