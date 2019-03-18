@@ -10,3 +10,6 @@ This page contains the test coverage for the features that have been implemented
 ![overall coverage sprint 4](https://imgur.com/oEFFO0s.png)
 ###  MainActivity coverage
 ![mainactivity coverage sprint 4](https://imgur.com/BsgHN46.png)
+
+It can be found that we are covering the features we have been worked on and other functions that we have touched while we are implementing new features.
+As we can see a growth in the percentage of the test coverage as more features are implemented.
