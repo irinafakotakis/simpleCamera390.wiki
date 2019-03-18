@@ -52,4 +52,4 @@ This mockup displays the process of how the shutter notification functions. The 
 test
 <br>
 
-![](https://i.imgur.com/AoQK76l.mp4)
+![](https://i.imgur.com/AoQK76l.gif)
