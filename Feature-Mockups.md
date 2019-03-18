@@ -52,5 +52,7 @@ This mockup displays the process of how the shutter notification functions. The 
 The user clicks on the red icon to enable to "Burst Mode" that takes many shots at once. The gif shows the animation that takes place.
 
 <br>
+
 ![](https://i.imgur.com/uVLIh5y.png)
+
 Link to mockup gif: [Burst Photo](https://imgur.com/AoQK76l)
