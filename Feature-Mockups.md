@@ -80,3 +80,17 @@ Clicking the T icon for Timestamp enables today's date to be saved on top of the
 ![](https://i.imgur.com/TnC7EZ4.png)
 
 ![](https://i.imgur.com/9l33c6c.png)
+
+
+### Sticker
+
+<br>
+
+Clicking the S icon for Sticker enables a sticker to be added to (and potentially moved around) the screen and saved with the picture.
+
+<br>
+<br>
+
+![](https://i.imgur.com/gaL2R2k.png)
+
+![](https://i.imgur.com/febIAy1.png)
