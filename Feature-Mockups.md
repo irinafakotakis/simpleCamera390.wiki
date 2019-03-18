@@ -45,3 +45,11 @@ This mockup displays the process of how the shutter notification functions. The 
 <br>
 
 ![](https://i.imgur.com/H4U0jFA.jpg)
+
+
+### Burst Photo
+<br>
+test
+<br>
+
+![](https://i.imgur.com/AoQK76l.mp4)
