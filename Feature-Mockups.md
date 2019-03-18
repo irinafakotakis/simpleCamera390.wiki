@@ -53,6 +53,6 @@ The user clicks on the red icon to enable to "Burst Mode" that takes many shots 
 
 <br>
 
-![](https://i.imgur.com/uVLIh5y.png)
+![](https://i.imgur.com/N9ky60A.png)
 
 Link to mockup gif: [Burst Photo](https://imgur.com/AoQK76l)
