@@ -56,3 +56,13 @@ The user clicks on the red icon to enable to "Burst Mode" that takes many shots 
 ![](https://i.imgur.com/N9ky60A.png)
 
 Link to mockup gif: [Burst Photo](https://imgur.com/AoQK76l)
+
+
+### Front-Facing Flash
+<br>
+This feature is automatically enabled when the flash button is on in front-facing camera. Below is a gif that shows the implementation of it.
+
+<br>
+<br>
+
+Link to mockup gif: [Front-Facing Flash](https://imgur.com/zqiqu2c)
