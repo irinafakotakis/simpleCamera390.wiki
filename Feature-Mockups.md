@@ -66,3 +66,17 @@ This feature is automatically enabled when the flash button is on in front-facin
 <br>
 
 Link to mockup gif: [Front-Facing Flash](https://imgur.com/zqiqu2c)
+
+
+### Timestamp
+
+<br>
+
+Clicking the T icon for Timestamp enables today's date to be saved on top of the picture.
+
+<br>
+<br>
+
+![](https://i.imgur.com/TnC7EZ4.png)
+
+![](https://i.imgur.com/9l33c6c.png)
