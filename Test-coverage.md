@@ -5,3 +5,8 @@ This page contains the test coverage for the features that have been implemented
 ![overall coverage sprint 3](https://imgur.com/lBnKsLZ.png)
 ###  MainActivity coverage
 ![mainactivity coverage sprint 3](https://imgur.com/2fj7weP.png)
+## Sprint 4
+###  Overall coverage
+![overall coverage sprint 4](https://imgur.com/oEFFO0s.png)
+###  MainActivity coverage
+![mainactivity coverage sprint 4](https://imgur.com/BsgHN46.png)
