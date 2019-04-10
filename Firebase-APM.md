@@ -1,21 +1,21 @@
 # Firebase APM
 
-The following shows the number of active users in the last 1, 7 and 28 days as well as total users in the last 30 minutes.
+The following shows the number of active users in the last 1, 7 and 28 days as well as total users in the last 30 minutes (in this case, there were 0 users in the last 30 minutes).
 
-![](https://i.imgur.com/jHwCs99.png)
+![](https://i.imgur.com/WVc99T1.png)
 
-This screenshot shows which of the classes of the app are users mostly interacting with. In this case, MainActivity was 'interacted' with 100%.
+This screenshot shows the amount of events total users have performed and how many events per user over the period.
 
-![](https://i.imgur.com/8BuH84q.png)
+![](https://i.imgur.com/7JWSOOO.png)
 
 It further shows more detailed information regarding the top screens users use most and the average time spent on each screen.
 
-![](https://i.imgur.com/nvAmaQ5.png)
+![](https://i.imgur.com/wATrpTo.png)
 
 APM also shows how stable the app (all its versions) is, that includes app crashes.
 
-![](https://i.imgur.com/3DNF2UK.png)
+![](https://i.imgur.com/du4ikGW.png)
 
 Finally, it shows the app version adoption by users and what is the percentage of active users and crash-free users.
 
-![](https://i.imgur.com/KaBzNIN.png)
+![](https://i.imgur.com/4v74TqG.png)
