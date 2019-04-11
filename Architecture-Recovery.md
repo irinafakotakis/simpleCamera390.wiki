@@ -5,10 +5,10 @@ The class diagram has been partitioned into packages. Given that the bulk of the
   
 <a href="https://imgur.com/y8CJzu1"><img src="https://i.imgur.com/y8CJzu1.png" title="source: imgur.com" /></a>
 
-### Activities Package (updated in Sprint 4)
+### Activities Package (updated in Sprint 6)
 The expanded classes consists of the **MainActivity**, **SplashActivity**, **SettingsActivity** and **SimpleActivity**. They were all implemented by the Simple-Camera developer(s). All other classes are base classes and extensions imported from the many android libraries and their own shared library [Simple-Mobile-Tools-Commons](https://github.com/SimpleMobileTools/Simple-Commons). 
  
-<a href="https://imgur.com/My7O6yr"><img src="https://i.imgur.com/My7O6yr.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/IkBZfQ6"><img src="https://i.imgur.com/IkBZfQ6.png" title="source: imgur.com" /></a>
 
 ### Views Package (updated in sprint 4)
 The expanded classes consists of the **CameraPreview**, **AutoFitTextureView** and **FocusCircleView**. Notice that the **CameraPreview** class contains the core features of the Simple-Camera application including the _captureStillPicture_ and _startRecording_ functions.   
