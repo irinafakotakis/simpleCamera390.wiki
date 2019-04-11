@@ -50,4 +50,15 @@ The attributes and functions implemented for the black & white filter and the sa
 The **MainActivity.kt** class contains the new functions related to selfie-flash, burst-shot, filters, stickers, and timestamps. We also added getters, setters and refactored some functions by adding parameters to facilitate mocking during testing.
  
 <a href="https://imgur.com/zcTJBis"><img src="https://i.imgur.com/zcTJBis.png" title="source: imgur.com" /></a>
- 
+
+### MyPreview Interface
+
+One method was added to the interface and overridden in the Camera Preview class.  
+
+<a href="https://imgur.com/vGs9C93"><img src="https://i.imgur.com/vGs9C93.png" title="source: imgur.com" /></a>
+
+### Camera Preview
+
+Overridden isUsingFrontCamera from MyPreview interface.
+
+<a href="https://imgur.com/NOc5WZD"><img src="https://i.imgur.com/NOc5WZD.png" title="source: imgur.com" /></a>
