@@ -43,3 +43,11 @@ Function setCameraEffect() is overridden in the CameraPreview class for Sprint 4
 The attributes and functions implemented for the black & white filter and the saturation filter of Sprint 4 are highlighted.
 
 <a href="https://imgur.com/76I3V22"><img src="https://i.imgur.com/76I3V22.jpg" title="source: imgur.com" /></a>
+
+# Release Three
+### Main Activity
+
+The **MainActivity.kt** class contains the new functions related to selfie-flash, burst-shot, filters, stickers, and timestamps. We also added getters, setters and refactored some functions by adding parameters to facilitate mocking during testing.
+ 
+<a href="https://imgur.com/zcTJBis"><img src="https://i.imgur.com/zcTJBis.png" title="source: imgur.com" /></a>
+ 
