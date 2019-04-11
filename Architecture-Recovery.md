@@ -1,6 +1,6 @@
 This page contains the architecture recovered from the Simple-Camera app. The following diagrams were directly extracted from the Kotlin sub-directory of the project. 
 
-###  Class Diagram (Updated in Sprint 4)
+###  Class Diagram 
 The class diagram has been partitioned into packages. Given that the bulk of the features of the existing application resides in the **activities** and **views** packages, it was necessary for them to have their respective diagrams. The remaining packages have their classes expanded.   
   
 <a href="https://imgur.com/y8CJzu1"><img src="https://i.imgur.com/y8CJzu1.png" title="source: imgur.com" /></a>
@@ -10,10 +10,10 @@ The expanded classes consists of the **MainActivity**, **SplashActivity**, **Set
  
 <a href="https://imgur.com/rICzRPc"><img src="https://i.imgur.com/rICzRPc.png" title="source: imgur.com" /></a>
 
-### Views Package (updated in sprint 4)
+### Views Package (updated in sprint 6)
 The expanded classes consists of the **CameraPreview**, **AutoFitTextureView** and **FocusCircleView**. Notice that the **CameraPreview** class contains the core features of the Simple-Camera application including the _captureStillPicture_ and _startRecording_ functions.   
 
-<a href="https://imgur.com/oE5GQRo"><img src="https://i.imgur.com/oE5GQRo.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/ZeMCDsB"><img src="https://i.imgur.com/ZeMCDsB.png" title="source: imgur.com" /></a>
 
 # Release 1
 ## Sprint 1 & 2
