@@ -20,4 +20,4 @@ As we can see a growth in the percentage of the test coverage as more features a
 ![mainactivity coverage](https://imgur.com/8t9FHoq.png)
 ![mainactivity coverage](https://imgur.com/PkIlPdm.png)
 
-During the third release, we maintain the similar coverage rate as we are working on more features. There is a small growth in the percentage as more features are implemented.
+During the third release, we maintain the similar coverage rate as we are working on more features, which implies that we keep all our new features tested.
