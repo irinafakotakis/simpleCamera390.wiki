@@ -13,7 +13,7 @@ This page contains the test coverage for the features that have been implemented
 
 It can be found that we are covering the features we have been worked on and other functions that we have touched while we are implementing new features.
 As we can see a growth in the percentage of the test coverage as more features are implemented.
-# Release Two
+# Release Third
 ###  Overall coverage
 ![overall coverage](https://imgur.com/mxEdALq.png)
 ###  MainActivity coverage
