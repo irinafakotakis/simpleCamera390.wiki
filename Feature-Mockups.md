@@ -121,4 +121,26 @@ The user clicks on the red icon to enable to "Burst Mode" that takes many shots 
 Link to mockup gif: [Burst Photo](https://imgur.com/AoQK76l)
 
 <br>
+
+### Filter suite completion (Aqua, Blackboard, Posterize, Sepia)
+<br>
+The filters work just like the previous filters, the user would click the corrosponding filter label to turn the filter on/off
+<br>
+
+### Mockups for the filters
+
+## Aqua
+
+![](https://i.imgur.com/pcvulzR.jpg?1)
+
+## Blackboard
+
+## Posterize
+
+![](https://i.imgur.com/Hq9V5QX.png?1)
+
+## Sepia
+
+![](https://i.imgur.com/Dj4opzU.png?1)
+
 <a href="#The-following-page-will-include-the-mockups-of-the-features-for-the-3-releases">back to the top!</a>
