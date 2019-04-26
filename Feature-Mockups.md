@@ -2,11 +2,13 @@ The following page will include the mockups of the features for the 3 releases.
 
 <a href="#sprint-2-release-1">Sprint 2 (Release 1)</a>
 <br>
-<a href="#sprints-3-and-4-release-2">Sprints 3 and 4 (Release 2)</a>
+<a href="#sprint-3-release-2">Sprints 3 (Release 2)</a>
 <br>
-Sprint 5
+<a href="#sprint-4-release-2">Sprints 4 (Release 2)</a>
 <br>
-Sprint 6 (Release 3)
+<a href="#sprint-5-release-3">Sprint 5 (Release 3)</a>
+<br>
+<a href="#sprint-6-release-3">Sprint 6 (Release 3)</a>
 
 ## Sprint 2 (Release 1)
 ### Functionality to change the docker color
@@ -22,22 +24,25 @@ Sprint 6 (Release 3)
 ![](https://i.imgur.com/U6oinSA.jpg)
 <br>
 <br>
-## Sprints 3 and 4 (Release 2)
+## Sprint 3 (Release 2)
 ### Black and White camera filter
 ![](https://i.imgur.com/LZUxw5x.png)
 <br>
 The steps for this mock up go from left to right, top to bottom. In red would be where the user clicks, and in green would be the additions we would create to make the feature possible to use. For the gray-scale algorithm, we have decided to use the green-channel algorithm for greater speed based on the following article http://www.tannerhelland.com/3643/grayscale-image-algorithm-vb6/.
-<br>
-### Saturation camera filter
-![](https://i.imgur.com/vLW6Z3y.png)
-<br>
-The steps for this mock up go from left to right. This is the final design agreed upon after not a consideration from the team after the design from the Black and White filter.
 <br>
 
 ### Functionality to toggle Gridlines
 ![](https://i.imgur.com/ggOJ0OH.jpg) 
 <br>
 The steps for this mock up the steps to toggle on the gridlines follows the order from left to right.
+
+## Sprint 4 (Release 2)
+
+### Saturation camera filter
+![](https://i.imgur.com/vLW6Z3y.png)
+<br>
+The steps for this mock up go from left to right. This is the final design agreed upon after not a consideration from the team after the design from the Black and White filter.
+<br>
 
 ### Shutter Notification
 <br>
@@ -46,7 +51,7 @@ This mockup displays the process of how the shutter notification functions. The 
 
 ![](https://i.imgur.com/H4U0jFA.jpg)
 
-
+## Sprints 5 and 6 (Release 3)
 ### Burst Photo
 <br>
 The user clicks on the red icon to enable to "Burst Mode" that takes many shots at once. The gif shows the animation that takes place.
