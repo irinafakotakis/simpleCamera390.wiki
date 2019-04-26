@@ -11,9 +11,6 @@
 <a href="#sprint-6-release-3">Sprint 6 (Release 3)</a>
 
 
-<br>
-<a href="#The-following-page-will-include-the-mockups-of-the-features-for-the-3-releases">test 123</a>
-
 ## Sprint 2 (Release 1)
 ### Functionality to change the docker color
 ##### Step 1: <br>
@@ -28,7 +25,8 @@
 ![](https://i.imgur.com/U6oinSA.jpg)
 <br>
 <br>
-## Sprint 3 (Release 2)
+## Sprint 3 (Release 2) <br>
+<a href="#The-following-page-will-include-the-mockups-of-the-features-for-the-3-releases">back to the top!</a>
 
 ### Functionality to toggle Gridlines
 ![](https://i.imgur.com/ggOJ0OH.jpg) 
@@ -42,7 +40,8 @@ This mockup displays the process of how the shutter notification functions. The 
 
 ![](https://i.imgur.com/H4U0jFA.jpg)
 
-## Sprint 4 (Release 2)
+## Sprint 4 (Release 2) <br>
+<a href="#The-following-page-will-include-the-mockups-of-the-features-for-the-3-releases">back to the top!</a>
 
 ### Saturation camera filter (renamed Solar)
 ![](https://i.imgur.com/vLW6Z3y.png)
@@ -56,7 +55,8 @@ The steps for this mockup go from left to right. This is the final design agreed
 The steps for this mock up go from left to right, top to bottom. In red would be where the user clicks, and in green would be the additions we would create to make the feature possible to use. For the gray-scale algorithm, we have decided to use the green-channel algorithm for greater speed based on the following article http://www.tannerhelland.com/3643/grayscale-image-algorithm-vb6/.
 <br>
 
-## Sprint 5 (Release 3)
+## Sprint 5 (Release 3) <br>
+<a href="#The-following-page-will-include-the-mockups-of-the-features-for-the-3-releases">back to the top!</a>
 
 ### Front-Facing Flash (renamed Selfie Flash)
 <br>
@@ -74,7 +74,8 @@ The final filter added to our filter suite works exactly like the previous filte
 
 ![Invert](https://i.imgur.com/wonkEen.png?1)
 
-## Sprint 6 (Release 3)
+## Sprint 6 (Release 3) <br>
+<a href="#The-following-page-will-include-the-mockups-of-the-features-for-the-3-releases">back to the top!</a>
 
 ### Timestamp
 
