@@ -10,7 +10,7 @@ The following page will include the mockups of the features for the 3 releases.
 <br>
 <a href="#sprint-6-release-3">Sprint 6 (Release 3)</a>
 
-## test one
+## test one.
 <br>
 <a href="#test-one">test 123</a>
 
