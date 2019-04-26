@@ -1,4 +1,4 @@
-The following page will include the mockups of the features for the 3 releases.
+#The following page will include the mockups of the features for the 3 releases.
 
 <a href="#sprint-2-release-1">Sprint 2 (Release 1)</a>
 <br>
@@ -12,7 +12,7 @@ The following page will include the mockups of the features for the 3 releases.
 
 
 <br>
-<a href="The following page will include the mockups of the features for the 3 releases.">back to the top</a>
+<a href="#The-following-page-will-include-the-mockups-of-the-features-for-the-3-releases.">back to the top</a>
 
 ## Sprint 2 (Release 1)
 ### Functionality to change the docker color
