@@ -1,4 +1,4 @@
-#The following page will include the mockups of the features for the 3 releases.
+The following page will include the mockups of the features for the 3 releases.
 
 <a href="#sprint-2-release-1">Sprint 2 (Release 1)</a>
 <br>
@@ -11,6 +11,8 @@
 <a href="#sprint-6-release-3">Sprint 6 (Release 3)</a>
 
 
+<br>
+<a href="#The-following-page-will-include-the-mockups-of-the-features-for-the-3-releases">back to the top</a>
 
 ## Sprint 2 (Release 1)
 ### Functionality to change the docker color
@@ -41,9 +43,6 @@ This mockup displays the process of how the shutter notification functions. The 
 ![](https://i.imgur.com/H4U0jFA.jpg)
 
 ## Sprint 4 (Release 2)
-
-<br>
-<a href="#The-following-page-will-include-the-mockups-of-the-features-for-the-3-releases.">back to the top</a>
 
 ### Saturation camera filter (renamed Solar)
 ![](https://i.imgur.com/vLW6Z3y.png)
