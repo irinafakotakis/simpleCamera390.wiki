@@ -25,24 +25,11 @@ The following page will include the mockups of the features for the 3 releases.
 <br>
 <br>
 ## Sprint 3 (Release 2)
-### Black and White camera filter
-![](https://i.imgur.com/LZUxw5x.png)
-<br>
-The steps for this mock up go from left to right, top to bottom. In red would be where the user clicks, and in green would be the additions we would create to make the feature possible to use. For the gray-scale algorithm, we have decided to use the green-channel algorithm for greater speed based on the following article http://www.tannerhelland.com/3643/grayscale-image-algorithm-vb6/.
-<br>
 
 ### Functionality to toggle Gridlines
 ![](https://i.imgur.com/ggOJ0OH.jpg) 
 <br>
 The steps for this mock up the steps to toggle on the gridlines follows the order from left to right.
-
-## Sprint 4 (Release 2)
-
-### Saturation camera filter
-![](https://i.imgur.com/vLW6Z3y.png)
-<br>
-The steps for this mock up go from left to right. This is the final design agreed upon after not a consideration from the team after the design from the Black and White filter.
-<br>
 
 ### Shutter Notification
 <br>
@@ -51,19 +38,23 @@ This mockup displays the process of how the shutter notification functions. The 
 
 ![](https://i.imgur.com/H4U0jFA.jpg)
 
-## Sprints 5 and 6 (Release 3)
-### Burst Photo
+## Sprint 4 (Release 2)
+
+### Saturation camera filter (renamed Solar)
+![](https://i.imgur.com/vLW6Z3y.png)
 <br>
-The user clicks on the red icon to enable to "Burst Mode" that takes many shots at once. The gif shows the animation that takes place.
-
+The steps for this mockup go from left to right. This is the final design agreed upon after consideration from the team following the design of the Black and White filter.
 <br>
 
-![](https://i.imgur.com/N9ky60A.png)
+### Black and White camera filter
+![](https://i.imgur.com/LZUxw5x.png)
+<br>
+The steps for this mock up go from left to right, top to bottom. In red would be where the user clicks, and in green would be the additions we would create to make the feature possible to use. For the gray-scale algorithm, we have decided to use the green-channel algorithm for greater speed based on the following article http://www.tannerhelland.com/3643/grayscale-image-algorithm-vb6/.
+<br>
 
-Link to mockup gif: [Burst Photo](https://imgur.com/AoQK76l)
+## Sprints 5 (Release 3)
 
-
-### Front-Facing Flash
+### Front-Facing Flash (renamed Selfie Flash)
 <br>
 This feature is automatically enabled when the flash button is on in front-facing camera. Below is a gif that shows the implementation of it.
 
@@ -72,6 +63,14 @@ This feature is automatically enabled when the flash button is on in front-facin
 
 Link to mockup gif: [Front-Facing Flash](https://imgur.com/zqiqu2c)
 
+### Inverted camera Filter
+<br>
+The final filter added to our filter suite works exactly like the previous filters and can be accessed from the same buttons on the main page. The user is able to click the filter on or off.
+<br>
+
+![Invert](https://i.imgur.com/wonkEen.png?1)
+
+## Sprints 6 (Release 3)
 
 ### Timestamp
 
@@ -91,7 +90,7 @@ Clicking the T icon for Timestamp enables today's date to be saved on top of the
 
 <br>
 
-Clicking the S icon for Sticker enables a sticker to be added to (and potentially moved around) the screen and saved with the picture.
+Clicking the S icon for Sticker enables a sticker to be added to (and potentially moved around) the screen and saved with the picture. We project to add a number of stickers that work in the same fashion.
 
 <br>
 <br>
@@ -99,3 +98,14 @@ Clicking the S icon for Sticker enables a sticker to be added to (and potentiall
 ![](https://i.imgur.com/gaL2R2k.png)
 
 ![](https://i.imgur.com/febIAy1.png)
+
+
+### Burst Photo
+<br>
+The user clicks on the red icon to enable to "Burst Mode" that takes many shots at once. The gif shows the animation that takes place.
+
+<br>
+
+![](https://i.imgur.com/N9ky60A.png)
+
+Link to mockup gif: [Burst Photo](https://imgur.com/AoQK76l)
