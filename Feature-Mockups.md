@@ -52,7 +52,7 @@ The steps for this mockup go from left to right. This is the final design agreed
 The steps for this mock up go from left to right, top to bottom. In red would be where the user clicks, and in green would be the additions we would create to make the feature possible to use. For the gray-scale algorithm, we have decided to use the green-channel algorithm for greater speed based on the following article http://www.tannerhelland.com/3643/grayscale-image-algorithm-vb6/.
 <br>
 
-## Sprints 5 (Release 3)
+## Sprint 5 (Release 3)
 
 ### Front-Facing Flash (renamed Selfie Flash)
 <br>
@@ -70,7 +70,7 @@ The final filter added to our filter suite works exactly like the previous filte
 
 ![Invert](https://i.imgur.com/wonkEen.png?1)
 
-## Sprints 6 (Release 3)
+## Sprint 6 (Release 3)
 
 ### Timestamp
 
