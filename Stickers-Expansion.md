@@ -1,4 +1,4 @@
-##Stickers Expansion Pack
+## Stickers Expansion Pack <br>
 The sticker expansion issue brings to the project 
 6 Brand new stickers to the stickers that were already implemented at Sprint 6
 
